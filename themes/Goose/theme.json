@@ -1,0 +1,42 @@
+{
+  "name": "Goose",
+  "author": "Aramaki",
+  "version": "1.0.0",
+  "colors": {
+    "bg": "#000000",
+    "surface": "#0E0B0AD6",
+    "surface_raised": "#1A1513E5",
+    "surface_hover": "#2A1F1BF5",
+    "border": "#4A3A33",
+    "text": "#F2EEEA",
+    "text_strong": "#FFFFFF",
+    "text_muted": "#B5A9A2",
+    "text_disabled": "#6E625C",
+    "text_on_accent": "#1A0F0A",
+    "accent": "#F08A5D",
+    "accent_hover": "#FFA67E",
+    "accent_alt": "#E8A0A0",
+    "focus_ring": "#FFB08A",
+    "success": "#8CC96E",
+    "warning": "#F2B654",
+    "danger": "#F2737A",
+    "info": "#7DB8F0",
+    "scrim": "#000000C8"
+  },
+  "background": {
+    "image": "bg.png",
+    "dim": 0.15
+  },
+  "effects": {
+    "focus": {
+      "kind": "glow",
+      "speed": 0.8,
+      "amount": 80,
+      "color": "accent_hover"
+    }
+  },
+  "audio": {
+    "bgm": "music.ogg",
+    "volume": 0.6
+  }
+}

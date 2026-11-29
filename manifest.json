@@ -1,7 +1,7 @@
 {
   "format": 1,
   "repo": "A-Theme/RomM-Themes",
-  "count": 160,
+  "count": 161,
   "themes": [
     {
       "id": "abyssal-lantern",
@@ -1090,6 +1090,23 @@
       "bytes": 1260534,
       "screenshot": "screenshots/Golden Aura.webp",
       "thumb": "thumbs/Golden Aura.webp"
+    },
+    {
+      "id": "goose",
+      "folder": "Goose",
+      "name": "Goose",
+      "author": "Aramaki",
+      "version": "1.0.0",
+      "path": "themes/Goose",
+      "roles_set": 19,
+      "has_background": true,
+      "has_font": false,
+      "has_mascot": false,
+      "has_music": true,
+      "animated": false,
+      "bytes": 1901211,
+      "screenshot": null,
+      "thumb": null
     },
     {
       "id": "gothic-hull",
