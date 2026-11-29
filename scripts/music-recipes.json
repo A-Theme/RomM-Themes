@@ -89,6 +89,22 @@
 
     "Frost Arrow":       {"style": "ice", "key": "B", "bpm": 66, "seed": 1501},
     "Tall Ship":         {"style": "shanty", "key": "D", "bpm": 200, "seed": 1601},
+    "Sombrero Glow":     {"style": "space", "key": "D", "bpm": 70, "seed": 1701, "with": ["sparkle"]},
+    "Above the Storm":   {"style": "angelic", "key": "F", "bpm": 72, "seed": 1702, "with": ["choir", "wind"]},
+    "Rain Street":       {"style": "minimal", "key": "A", "bpm": 76, "seed": 1703, "with": ["rain", "melancholy"]},
+    "Lantern Steps":     {"style": "forest", "key": "G", "bpm": 84, "seed": 1704, "with": ["crickets", "stream"]},
+    "Great Wave Dusk":   {"style": "eastern", "key": "D", "bpm": 96, "seed": 1705, "with": ["aquatic", "storm"]},
+    "Cloud City Duel":   {"style": "scifi_fanfare", "key": "C", "bpm": 90, "seed": 1706, "with": ["epic", "dark"]},
+    "Death Star Rise":   {"style": "march", "key": "G", "bpm": 104, "seed": 1707, "with": ["war", "epic"]},
+    "Master Sword":      {"style": "adventure", "key": "D", "bpm": 112, "seed": 1708, "with": ["magic", "sparkle"]},
+    "Mushroom Kingdom":  {"style": "chiptune", "key": "C", "bpm": 150, "seed": 1709, "with": ["playful", "jig"]},
+    "Black Mesa":        {"style": "lab", "key": "E", "bpm": 96, "seed": 1710, "with": ["hum", "clank", "dark"]},
+    "Winter Is Coming":  {"style": "viking", "key": "D", "bpm": 88, "seed": 1711, "with": ["war", "wind", "epic"]},
+    "Miku Studio":       {"style": "synthwave", "key": "F#", "bpm": 128, "seed": 1712, "with": ["sparkle"]},
+    "Robot Rock":        {"style": "drive", "key": "A", "bpm": 122, "seed": 1713, "with": ["drive"]},
+    "G-Man":             {"style": "ominous", "key": "C#", "bpm": 60, "seed": 1714, "with": ["whispers", "hum"]},
+    "Original Trilogy":  {"style": "scifi_fanfare", "key": "Bb", "bpm": 108, "seed": 1715, "with": ["epic", "strings"]},
+
     "Borbs Lair":      {"style": "borb_theme", "seed": 11, "volume": 0.55}
   }
 }

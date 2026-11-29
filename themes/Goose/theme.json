@@ -25,18 +25,33 @@
   },
   "background": {
     "image": "bg.png",
-    "dim": 0.15
+    "dim": 0.45,
+    "animation": {
+      "kind": "sheet",
+      "file": "sheet.png",
+      "frame_width": 320,
+      "frame_height": 180,
+      "frames": 32,
+      "fps": 10,
+      "loop": true
+    }
   },
   "effects": {
     "focus": {
-      "kind": "glow",
-      "speed": 0.8,
-      "amount": 80,
+      "kind": "lift",
+      "speed": 1.0,
+      "amount": 70,
       "color": "accent_hover"
     }
   },
   "audio": {
     "bgm": "music.ogg",
     "volume": 0.6
+  },
+  "font": {
+    "file": "Quicksand-Bold.ttf"
+  },
+  "assets": {
+    "mascot": "mascot.png"
   }
 }

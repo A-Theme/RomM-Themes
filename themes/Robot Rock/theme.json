@@ -1,7 +1,7 @@
 {
   "name": "Robot Rock",
   "author": "Aramaki",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "colors": {
     "bg": "#0D070A",
     "surface": "#140D11D6",
@@ -25,19 +25,38 @@
   },
   "background": {
     "image": "bg.png",
-    "dim": 0.4,
+    "dim": 0.45,
     "motion": {
       "kind": "zoom",
       "speed": 0.2,
       "amount": 5
+    },
+    "animation": {
+      "kind": "sheet",
+      "file": "sheet.png",
+      "frame_width": 320,
+      "frame_height": 180,
+      "frames": 32,
+      "fps": 12,
+      "loop": true
     }
   },
   "effects": {
     "focus": {
-      "kind": "pulse",
-      "speed": 0.8,
-      "amount": 70,
+      "kind": "ticks",
+      "speed": 1.0,
+      "amount": 60,
       "color": "accent_hover"
     }
+  },
+  "audio": {
+    "bgm": "music.ogg",
+    "volume": 0.5
+  },
+  "font": {
+    "file": "LeagueSpartan-SemiBold.otf"
+  },
+  "assets": {
+    "mascot": "mascot.png"
   }
 }

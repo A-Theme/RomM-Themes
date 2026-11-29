@@ -1,7 +1,7 @@
 {
   "name": "Master Sword",
   "author": "Aramaki",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "colors": {
     "bg": "#0D0D0D",
     "surface": "#141414D6",
@@ -30,14 +30,33 @@
       "kind": "zoom",
       "speed": 0.2,
       "amount": 5
+    },
+    "animation": {
+      "kind": "sheet",
+      "file": "sheet.png",
+      "frame_width": 320,
+      "frame_height": 180,
+      "frames": 32,
+      "fps": 10,
+      "loop": true
     }
   },
   "effects": {
     "focus": {
-      "kind": "shimmer",
+      "kind": "inner_glow",
       "speed": 1.0,
-      "amount": 70,
+      "amount": 65,
       "color": "accent_hover"
     }
+  },
+  "audio": {
+    "bgm": "music.ogg",
+    "volume": 0.5
+  },
+  "font": {
+    "file": "EBGaramond12-Regular.otf"
+  },
+  "assets": {
+    "mascot": "mascot.png"
   }
 }

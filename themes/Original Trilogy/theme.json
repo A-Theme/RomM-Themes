@@ -1,7 +1,7 @@
 {
   "name": "Original Trilogy",
   "author": "Aramaki",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "colors": {
     "bg": "#0D0D0D",
     "surface": "#141414D6",
@@ -30,14 +30,33 @@
       "kind": "pan",
       "speed": 0.3,
       "amount": 8
+    },
+    "animation": {
+      "kind": "sheet",
+      "file": "sheet.png",
+      "frame_width": 320,
+      "frame_height": 180,
+      "frames": 32,
+      "fps": 10,
+      "loop": true
     }
   },
   "effects": {
     "focus": {
-      "kind": "glow",
-      "speed": 0.8,
-      "amount": 85,
+      "kind": "breathe",
+      "speed": 1.0,
+      "amount": 60,
       "color": "accent_hover"
     }
+  },
+  "audio": {
+    "bgm": "music.ogg",
+    "volume": 0.5
+  },
+  "font": {
+    "file": "Cabin-Regular.otf"
+  },
+  "assets": {
+    "mascot": "mascot.png"
   }
 }

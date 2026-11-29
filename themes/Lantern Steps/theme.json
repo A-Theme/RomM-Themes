@@ -1,7 +1,7 @@
 {
   "name": "Lantern Steps",
   "author": "Aramaki",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "colors": {
     "bg": "#0D0D07",
     "surface": "#14140DD6",
@@ -30,14 +30,33 @@
       "kind": "zoom",
       "speed": 0.3,
       "amount": 6
+    },
+    "animation": {
+      "kind": "sheet",
+      "file": "sheet.png",
+      "frame_width": 320,
+      "frame_height": 180,
+      "frames": 32,
+      "fps": 12,
+      "loop": true
     }
   },
   "effects": {
     "focus": {
-      "kind": "embers",
-      "speed": 0.7,
-      "amount": 40,
+      "kind": "inner_glow",
+      "speed": 1.0,
+      "amount": 60,
       "color": "accent_hover"
     }
+  },
+  "audio": {
+    "bgm": "music.ogg",
+    "volume": 0.5
+  },
+  "font": {
+    "file": "Vollkorn-Medium.ttf"
+  },
+  "assets": {
+    "mascot": "mascot.png"
   }
 }

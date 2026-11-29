@@ -1,7 +1,7 @@
 {
   "name": "Death Star Rise",
   "author": "Aramaki",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "colors": {
     "bg": "#0D0D0D",
     "surface": "#141414D6",
@@ -30,14 +30,33 @@
       "kind": "zoom",
       "speed": 0.2,
       "amount": 5
+    },
+    "animation": {
+      "kind": "sheet",
+      "file": "sheet.png",
+      "frame_width": 320,
+      "frame_height": 180,
+      "frames": 32,
+      "fps": 10,
+      "loop": true
     }
   },
   "effects": {
     "focus": {
-      "kind": "pulse",
-      "speed": 0.8,
-      "amount": 70,
+      "kind": "notched",
+      "speed": 1.0,
+      "amount": 40,
       "color": "accent_hover"
     }
+  },
+  "audio": {
+    "bgm": "music.ogg",
+    "volume": 0.5
+  },
+  "font": {
+    "file": "LeagueSpartan-SemiBold.otf"
+  },
+  "assets": {
+    "mascot": "mascot.png"
   }
 }
