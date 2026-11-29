@@ -1,0 +1,62 @@
+{
+  "name": "Rain Street",
+  "author": "Aramaki",
+  "version": "1.1.0",
+  "colors": {
+    "bg": "#090D0C",
+    "surface": "#101413D6",
+    "surface_raised": "#192120E5",
+    "surface_hover": "#293633F5",
+    "border": "#43524F",
+    "text": "#DFEAED",
+    "text_strong": "#FAFEFF",
+    "text_muted": "#A4AFB2",
+    "text_disabled": "#6A7173",
+    "accent": "#75CEEB",
+    "accent_hover": "#9FE8FF",
+    "accent_alt": "#8AA3E6",
+    "focus_ring": "#C6F1FF",
+    "success": "#8CC96E",
+    "warning": "#F2B654",
+    "danger": "#F2737A",
+    "info": "#7DB8F0",
+    "scrim": "#000000C8",
+    "text_on_accent": "#0E1413"
+  },
+  "background": {
+    "image": "bg.png",
+    "dim": 0.65,
+    "motion": {
+      "kind": "drift",
+      "speed": 0.2,
+      "amount": 4
+    },
+    "animation": {
+      "kind": "sheet",
+      "file": "sheet.png",
+      "frame_width": 320,
+      "frame_height": 180,
+      "frames": 32,
+      "fps": 12,
+      "loop": true
+    }
+  },
+  "effects": {
+    "focus": {
+      "kind": "rails",
+      "speed": 1.0,
+      "amount": 50,
+      "color": "accent_hover"
+    }
+  },
+  "audio": {
+    "bgm": "music.ogg",
+    "volume": 0.5
+  },
+  "font": {
+    "file": "Inter-Regular.otf"
+  },
+  "assets": {
+    "mascot": "mascot.png"
+  }
+}

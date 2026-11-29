@@ -1,0 +1,62 @@
+{
+  "name": "Death Star Rise",
+  "author": "Aramaki",
+  "version": "1.1.0",
+  "colors": {
+    "bg": "#0D0D0D",
+    "surface": "#141414D6",
+    "surface_raised": "#212121E5",
+    "surface_hover": "#363636F5",
+    "border": "#525252",
+    "text": "#DFE6ED",
+    "text_strong": "#FAFDFF",
+    "text_muted": "#A4ACB2",
+    "text_disabled": "#6A6E73",
+    "accent": "#75B2EB",
+    "accent_hover": "#9FD1FF",
+    "accent_alt": "#868AE6",
+    "focus_ring": "#C6E3FF",
+    "success": "#8CC96E",
+    "warning": "#F2B654",
+    "danger": "#F2737A",
+    "info": "#7DB8F0",
+    "scrim": "#000000C8",
+    "text_on_accent": "#141414"
+  },
+  "background": {
+    "image": "bg.png",
+    "dim": 0.45,
+    "motion": {
+      "kind": "zoom",
+      "speed": 0.2,
+      "amount": 5
+    },
+    "animation": {
+      "kind": "sheet",
+      "file": "sheet.png",
+      "frame_width": 320,
+      "frame_height": 180,
+      "frames": 32,
+      "fps": 10,
+      "loop": true
+    }
+  },
+  "effects": {
+    "focus": {
+      "kind": "notched",
+      "speed": 1.0,
+      "amount": 40,
+      "color": "accent_hover"
+    }
+  },
+  "audio": {
+    "bgm": "music.ogg",
+    "volume": 0.5
+  },
+  "font": {
+    "file": "LeagueSpartan-SemiBold.otf"
+  },
+  "assets": {
+    "mascot": "mascot.png"
+  }
+}

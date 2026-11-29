@@ -1,0 +1,62 @@
+{
+  "name": "Master Sword",
+  "author": "Aramaki",
+  "version": "1.1.0",
+  "colors": {
+    "bg": "#0D0D0D",
+    "surface": "#141414D6",
+    "surface_raised": "#212121E5",
+    "surface_hover": "#363636F5",
+    "border": "#525252",
+    "text": "#DFEDDF",
+    "text_strong": "#FAFFFA",
+    "text_muted": "#A5B2A4",
+    "text_disabled": "#6A736A",
+    "accent": "#79EB75",
+    "accent_hover": "#A2FF9F",
+    "accent_alt": "#8AE6B3",
+    "focus_ring": "#C7FFC6",
+    "success": "#8CC96E",
+    "warning": "#F2B654",
+    "danger": "#F2737A",
+    "info": "#7DB8F0",
+    "scrim": "#000000C8",
+    "text_on_accent": "#141414"
+  },
+  "background": {
+    "image": "bg.png",
+    "dim": 0.1,
+    "motion": {
+      "kind": "zoom",
+      "speed": 0.2,
+      "amount": 5
+    },
+    "animation": {
+      "kind": "sheet",
+      "file": "sheet.png",
+      "frame_width": 320,
+      "frame_height": 180,
+      "frames": 32,
+      "fps": 10,
+      "loop": true
+    }
+  },
+  "effects": {
+    "focus": {
+      "kind": "inner_glow",
+      "speed": 1.0,
+      "amount": 65,
+      "color": "accent_hover"
+    }
+  },
+  "audio": {
+    "bgm": "music.ogg",
+    "volume": 0.5
+  },
+  "font": {
+    "file": "EBGaramond12-Regular.otf"
+  },
+  "assets": {
+    "mascot": "mascot.png"
+  }
+}

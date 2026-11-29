@@ -1,0 +1,62 @@
+{
+  "name": "Miku Studio",
+  "author": "Aramaki",
+  "version": "1.1.0",
+  "colors": {
+    "bg": "#07090D",
+    "surface": "#0D0F14D6",
+    "surface_raised": "#151821E5",
+    "surface_hover": "#222736F5",
+    "border": "#3C4152",
+    "text": "#DFE8ED",
+    "text_strong": "#FAFDFF",
+    "text_muted": "#A4ADB2",
+    "text_disabled": "#6A6F73",
+    "accent": "#3EACEB",
+    "accent_hover": "#72CCFF",
+    "accent_alt": "#3D58E6",
+    "focus_ring": "#ABE1FF",
+    "success": "#8CC96E",
+    "warning": "#F2B654",
+    "danger": "#F2737A",
+    "info": "#7DB8F0",
+    "scrim": "#000000C8",
+    "text_on_accent": "#0B0E14"
+  },
+  "background": {
+    "image": "bg.png",
+    "dim": 0.5,
+    "motion": {
+      "kind": "drift",
+      "speed": 0.3,
+      "amount": 6
+    },
+    "animation": {
+      "kind": "sheet",
+      "file": "sheet.png",
+      "frame_width": 320,
+      "frame_height": 180,
+      "frames": 32,
+      "fps": 10,
+      "loop": true
+    }
+  },
+  "effects": {
+    "focus": {
+      "kind": "gradient",
+      "speed": 1.0,
+      "amount": 60,
+      "color": "accent_hover"
+    }
+  },
+  "audio": {
+    "bgm": "music.ogg",
+    "volume": 0.5
+  },
+  "font": {
+    "file": "Quicksand-Medium.ttf"
+  },
+  "assets": {
+    "mascot": "mascot.png"
+  }
+}

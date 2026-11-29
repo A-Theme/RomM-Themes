@@ -1,0 +1,62 @@
+{
+  "name": "Original Trilogy",
+  "author": "Aramaki",
+  "version": "1.1.0",
+  "colors": {
+    "bg": "#0D0D0D",
+    "surface": "#141414D6",
+    "surface_raised": "#212121E5",
+    "surface_hover": "#363636F5",
+    "border": "#525252",
+    "text": "#EDDFE2",
+    "text_strong": "#FFFAFB",
+    "text_muted": "#B2A4A7",
+    "text_disabled": "#736A6B",
+    "accent": "#EB234C",
+    "accent_hover": "#FF5C7E",
+    "accent_alt": "#4DD3E6",
+    "focus_ring": "#FF9DB2",
+    "success": "#8CC96E",
+    "warning": "#F2B654",
+    "danger": "#F2737A",
+    "info": "#7DB8F0",
+    "scrim": "#000000C8",
+    "text_on_accent": "#FFFFFF"
+  },
+  "background": {
+    "image": "bg.png",
+    "dim": 0.5,
+    "motion": {
+      "kind": "pan",
+      "speed": 0.3,
+      "amount": 8
+    },
+    "animation": {
+      "kind": "sheet",
+      "file": "sheet.png",
+      "frame_width": 320,
+      "frame_height": 180,
+      "frames": 32,
+      "fps": 10,
+      "loop": true
+    }
+  },
+  "effects": {
+    "focus": {
+      "kind": "breathe",
+      "speed": 1.0,
+      "amount": 60,
+      "color": "accent_hover"
+    }
+  },
+  "audio": {
+    "bgm": "music.ogg",
+    "volume": 0.5
+  },
+  "font": {
+    "file": "Cabin-Regular.otf"
+  },
+  "assets": {
+    "mascot": "mascot.png"
+  }
+}

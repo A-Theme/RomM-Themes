@@ -1,0 +1,62 @@
+{
+  "name": "Cloud City Duel",
+  "author": "Aramaki",
+  "version": "1.1.0",
+  "colors": {
+    "bg": "#0D0D0D",
+    "surface": "#141414D6",
+    "surface_raised": "#212121E5",
+    "surface_hover": "#363636F5",
+    "border": "#525252",
+    "text": "#DFEDED",
+    "text_strong": "#FAFFFF",
+    "text_muted": "#A4B2B2",
+    "text_disabled": "#6A7373",
+    "accent": "#559EF2",
+    "accent_hover": "#83BDFF",
+    "accent_alt": "#3993E6",
+    "focus_ring": "#B4D7FF",
+    "success": "#8CC96E",
+    "warning": "#F2B654",
+    "danger": "#F2737A",
+    "info": "#7DB8F0",
+    "scrim": "#000000C8",
+    "text_on_accent": "#05080F"
+  },
+  "background": {
+    "image": "bg.png",
+    "dim": 0.55,
+    "motion": {
+      "kind": "drift",
+      "speed": 0.2,
+      "amount": 4
+    },
+    "animation": {
+      "kind": "sheet",
+      "file": "sheet.png",
+      "frame_width": 320,
+      "frame_height": 180,
+      "frames": 24,
+      "fps": 12,
+      "loop": true
+    }
+  },
+  "effects": {
+    "focus": {
+      "kind": "runner",
+      "speed": 1.0,
+      "amount": 55,
+      "color": "accent_hover"
+    }
+  },
+  "audio": {
+    "bgm": "music.ogg",
+    "volume": 0.5
+  },
+  "font": {
+    "file": "Jura-Regular.otf"
+  },
+  "assets": {
+    "mascot": "mascot.png"
+  }
+}
