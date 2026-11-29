@@ -1,0 +1,43 @@
+{
+  "name": "Sombrero Glow",
+  "author": "Aramaki",
+  "version": "1.0.0",
+  "colors": {
+    "bg": "#07080D",
+    "surface": "#0D0F14D6",
+    "surface_raised": "#151821E5",
+    "surface_hover": "#222736F5",
+    "border": "#3C4052",
+    "text": "#DFEDEB",
+    "text_strong": "#FAFFFE",
+    "text_muted": "#A4B2B0",
+    "text_disabled": "#6A7371",
+    "accent": "#75EBD6",
+    "accent_hover": "#9FFFEF",
+    "accent_alt": "#80C6E6",
+    "focus_ring": "#C6FFF5",
+    "success": "#8CC96E",
+    "warning": "#F2B654",
+    "danger": "#F2737A",
+    "info": "#7DB8F0",
+    "scrim": "#000000C8",
+    "text_on_accent": "#0B0D14"
+  },
+  "background": {
+    "image": "bg.png",
+    "dim": 0.25,
+    "motion": {
+      "kind": "drift",
+      "speed": 0.2,
+      "amount": 4
+    }
+  },
+  "effects": {
+    "focus": {
+      "kind": "glow",
+      "speed": 0.8,
+      "amount": 85,
+      "color": "accent_hover"
+    }
+  }
+}

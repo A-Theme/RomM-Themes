@@ -1,0 +1,43 @@
+{
+  "name": "Cloud City Duel",
+  "author": "Aramaki",
+  "version": "1.0.0",
+  "colors": {
+    "bg": "#0D0D0D",
+    "surface": "#141414D6",
+    "surface_raised": "#212121E5",
+    "surface_hover": "#363636F5",
+    "border": "#525252",
+    "text": "#DFEDED",
+    "text_strong": "#FAFFFF",
+    "text_muted": "#A4B2B2",
+    "text_disabled": "#6A7373",
+    "accent": "#559EF2",
+    "accent_hover": "#83BDFF",
+    "accent_alt": "#3993E6",
+    "focus_ring": "#B4D7FF",
+    "success": "#8CC96E",
+    "warning": "#F2B654",
+    "danger": "#F2737A",
+    "info": "#7DB8F0",
+    "scrim": "#000000C8",
+    "text_on_accent": "#05080F"
+  },
+  "background": {
+    "image": "bg.png",
+    "dim": 0.55,
+    "motion": {
+      "kind": "drift",
+      "speed": 0.2,
+      "amount": 4
+    }
+  },
+  "effects": {
+    "focus": {
+      "kind": "glow",
+      "speed": 0.8,
+      "amount": 85,
+      "color": "accent_hover"
+    }
+  }
+}

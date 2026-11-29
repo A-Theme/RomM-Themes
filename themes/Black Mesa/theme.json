@@ -1,0 +1,43 @@
+{
+  "name": "Black Mesa",
+  "author": "Aramaki",
+  "version": "1.0.0",
+  "colors": {
+    "bg": "#070C0D",
+    "surface": "#0D1314D6",
+    "surface_raised": "#151F21E5",
+    "surface_hover": "#223236F5",
+    "border": "#3C4E52",
+    "text": "#DFEDE9",
+    "text_strong": "#FAFFFE",
+    "text_muted": "#A4B2AE",
+    "text_disabled": "#6A7370",
+    "accent": "#F28424",
+    "accent_hover": "#FFA85C",
+    "accent_alt": "#E6918A",
+    "focus_ring": "#FFCB9D",
+    "success": "#8CC96E",
+    "warning": "#F2B654",
+    "danger": "#F2737A",
+    "info": "#7DB8F0",
+    "scrim": "#000000C8",
+    "text_on_accent": "#140A05"
+  },
+  "background": {
+    "image": "bg.png",
+    "dim": 0.55,
+    "motion": {
+      "kind": "drift",
+      "speed": 0.2,
+      "amount": 4
+    }
+  },
+  "effects": {
+    "focus": {
+      "kind": "embers",
+      "speed": 0.8,
+      "amount": 40,
+      "color": "accent_hover"
+    }
+  }
+}

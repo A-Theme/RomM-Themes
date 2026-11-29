@@ -1,0 +1,43 @@
+{
+  "name": "Robot Rock",
+  "author": "Aramaki",
+  "version": "1.0.0",
+  "colors": {
+    "bg": "#0D070A",
+    "surface": "#140D11D6",
+    "surface_raised": "#21151BE5",
+    "surface_hover": "#36222CF5",
+    "border": "#523C47",
+    "text": "#EDDFDF",
+    "text_strong": "#FFFAFA",
+    "text_muted": "#B2A4A4",
+    "text_disabled": "#736A6A",
+    "accent": "#EB2623",
+    "accent_hover": "#FF5F5C",
+    "accent_alt": "#E6B35F",
+    "focus_ring": "#FF9F9D",
+    "success": "#8CC96E",
+    "warning": "#F2B654",
+    "danger": "#F2737A",
+    "info": "#7DB8F0",
+    "scrim": "#000000C8",
+    "text_on_accent": "#140B10"
+  },
+  "background": {
+    "image": "bg.png",
+    "dim": 0.4,
+    "motion": {
+      "kind": "zoom",
+      "speed": 0.2,
+      "amount": 5
+    }
+  },
+  "effects": {
+    "focus": {
+      "kind": "pulse",
+      "speed": 0.8,
+      "amount": 70,
+      "color": "accent_hover"
+    }
+  }
+}

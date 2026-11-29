@@ -1,0 +1,43 @@
+{
+  "name": "Lantern Steps",
+  "author": "Aramaki",
+  "version": "1.0.0",
+  "colors": {
+    "bg": "#0D0D07",
+    "surface": "#14140DD6",
+    "surface_raised": "#212115E5",
+    "surface_hover": "#363622F5",
+    "border": "#52523C",
+    "text": "#EDE9DF",
+    "text_strong": "#FFFEFA",
+    "text_muted": "#B2AFA4",
+    "text_disabled": "#73706A",
+    "accent": "#EBBF4A",
+    "accent_hover": "#FFDC7C",
+    "accent_alt": "#C5E648",
+    "focus_ring": "#FFEAB0",
+    "success": "#8CC96E",
+    "warning": "#F2B654",
+    "danger": "#F2737A",
+    "info": "#7DB8F0",
+    "scrim": "#000000C8",
+    "text_on_accent": "#14140B"
+  },
+  "background": {
+    "image": "bg.png",
+    "dim": 0.15,
+    "motion": {
+      "kind": "zoom",
+      "speed": 0.3,
+      "amount": 6
+    }
+  },
+  "effects": {
+    "focus": {
+      "kind": "embers",
+      "speed": 0.7,
+      "amount": 40,
+      "color": "accent_hover"
+    }
+  }
+}

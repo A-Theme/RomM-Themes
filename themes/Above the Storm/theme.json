@@ -1,0 +1,43 @@
+{
+  "name": "Above the Storm",
+  "author": "Aramaki",
+  "version": "1.0.0",
+  "colors": {
+    "bg": "#07070D",
+    "surface": "#0D0D14D6",
+    "surface_raised": "#151621E5",
+    "surface_hover": "#222336F5",
+    "border": "#3C3C52",
+    "text": "#EDDFE4",
+    "text_strong": "#FFFAFC",
+    "text_muted": "#B2A4AA",
+    "text_disabled": "#736A6D",
+    "accent": "#EB75A3",
+    "accent_hover": "#FF9FC4",
+    "accent_alt": "#C67EE6",
+    "focus_ring": "#FFC6DC",
+    "success": "#8CC96E",
+    "warning": "#F2B654",
+    "danger": "#F2737A",
+    "info": "#7DB8F0",
+    "scrim": "#000000C8",
+    "text_on_accent": "#0B0C14"
+  },
+  "background": {
+    "image": "bg.png",
+    "dim": 0.45,
+    "motion": {
+      "kind": "pan",
+      "speed": 0.3,
+      "amount": 8
+    }
+  },
+  "effects": {
+    "focus": {
+      "kind": "shimmer",
+      "speed": 1.0,
+      "amount": 70,
+      "color": "accent_hover"
+    }
+  }
+}
