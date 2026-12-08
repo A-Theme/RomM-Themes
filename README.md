@@ -33,9 +33,9 @@ validated in CI against the rules the client itself enforces.
 
 <!-- SCREENSHOTS:START -->
 <div align="center">
-<img src="https://raw.githubusercontent.com/A-Theme/RomM-Themes/main/screenshots/Firebrand.webp" width="320" alt="Firebrand" title="Firebrand"/>
-<img src="https://raw.githubusercontent.com/A-Theme/RomM-Themes/main/screenshots/Curdled%20Plot.webp" width="320" alt="Curdled Plot" title="Curdled Plot"/>
-<img src="https://raw.githubusercontent.com/A-Theme/RomM-Themes/main/screenshots/Sacred%20Geometry.webp" width="320" alt="Sacred Geometry" title="Sacred Geometry"/>
+<img src="https://raw.githubusercontent.com/A-Theme/RomM-Themes/main/screenshots/Brass%20Infirmary.webp" width="320" alt="Brass Infirmary" title="Brass Infirmary"/>
+<img src="https://raw.githubusercontent.com/A-Theme/RomM-Themes/main/screenshots/Verdant%20Pearl.webp" width="320" alt="Verdant Pearl" title="Verdant Pearl"/>
+<img src="https://raw.githubusercontent.com/A-Theme/RomM-Themes/main/screenshots/Twilight%20March.webp" width="320" alt="Twilight March" title="Twilight March"/>
 </div>
 <!-- SCREENSHOTS:END -->
 
