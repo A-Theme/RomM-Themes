@@ -33,9 +33,9 @@ validated in CI against the rules the client itself enforces.
 
 <!-- SCREENSHOTS:START -->
 <div align="center">
-<img src="https://raw.githubusercontent.com/A-Theme/RomM-Themes/main/screenshots/Cosmonaut%20Ape.webp" width="320" alt="Cosmonaut Ape" title="Cosmonaut Ape"/>
-<img src="https://raw.githubusercontent.com/A-Theme/RomM-Themes/main/screenshots/Firebrand.webp" width="320" alt="Firebrand" title="Firebrand"/>
-<img src="https://raw.githubusercontent.com/A-Theme/RomM-Themes/main/screenshots/Hexapod.webp" width="320" alt="Hexapod" title="Hexapod"/>
+<img src="https://raw.githubusercontent.com/A-Theme/RomM-Themes/main/screenshots/Chitin%20Amber.webp" width="320" alt="Chitin Amber" title="Chitin Amber"/>
+<img src="https://raw.githubusercontent.com/A-Theme/RomM-Themes/main/screenshots/Dusk%20Visitation.webp" width="320" alt="Dusk Visitation" title="Dusk Visitation"/>
+<img src="https://raw.githubusercontent.com/A-Theme/RomM-Themes/main/screenshots/Red%20Moon%20Lake.webp" width="320" alt="Red Moon Lake" title="Red Moon Lake"/>
 </div>
 <!-- SCREENSHOTS:END -->
 
